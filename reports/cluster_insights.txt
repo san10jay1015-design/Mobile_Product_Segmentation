@@ -1,0 +1,4 @@
+Cluster 0 - Budget Segment
+Cluster 1 - High Satisfaction Segment
+Cluster 2 - Low Satisfaction Segment
+Cluster 3 - Premium Segment
